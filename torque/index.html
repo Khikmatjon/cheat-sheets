@@ -21,6 +21,7 @@ button[aria-pressed=true]{background:#00bfff;border-color:#00bfff;color:#0a192f}
 button:focus-visible,a:focus-visible{outline:3px solid #ffd700;outline-offset:2px}
 .out{border-top:1px solid #3a5075;padding-top:14px;display:flex;flex-wrap:wrap;align-items:end;gap:4px 24px}
 .out strong{font:800 58px/1 Inter,system-ui,sans-serif;color:#ffd700;font-variant-numeric:tabular-nums}.out strong small{font-size:22px;margin-left:6px}
+.dl{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:18px;border-radius:10px;background:#ffd700;color:#0a192f;font-weight:800;font-size:17px;text-decoration:none}header .tip{margin:8px 0 0;font-size:14px}
 .out span{color:#c3cedd;font-size:15px}
 h2{font:800 22px/1.2 Inter,system-ui,sans-serif;margin:34px 0 8px;letter-spacing:-.01em}p{margin:0 0 12px}
 .m{color:var(--mute);font-size:14px}
@@ -41,6 +42,8 @@ footer{padding:20px 0 34px;font-size:14px;color:var(--mute)}footer a{color:var(-
 <h1>How tight should this bolt be?</h1><p>Pick the size, class and surface. You get the torque, and below it, where that number comes from.</p>
 <div id="pick"></div>
 <div class="out" aria-live="polite"><strong><span id="T" style="all:inherit;display:inline"></span><small>N·m</small></strong><span id="F"></span></div>
+<a class="dl" href="TechAxis_Bolt_Torque_Cheat_Sheet.pdf" download>Download the PDF</a>
+<p class="tip">One A4 page, free. If nothing happens inside Instagram, tap ••• at the top and choose “Open in browser”.</p>
 </div></header>
 <main class="w">
 <h2>Where the number comes from</h2>
@@ -69,7 +72,7 @@ footer{padding:20px 0 34px;font-size:14px;color:var(--mute)}footer a{color:var(-
 <section class="cta"><div class="w"><h2>Rather watch it?</h2><p>There’s a 7-minute video that works through the M10 example from start to finish.</p>
 <a class="p" href="https://youtu.be/rbxLe8ex0a4">Watch on YouTube</a>
 <a href="https://www.youtube.com/@techaxis_academy?sub_confirmation=1">Subscribe to TechAxis Academy</a>
-<a href="https://www.dropbox.com/scl/fi/3ambgjkpv06p2ad3zo0yk/TechAxis_Bolt_Torque_Cheat_Sheet.pdf?rlkey=rusjgfozj7qagp09oig0psen9&amp;dl=0">Get the one-page PDF</a></div></section>
+<a href="TechAxis_Bolt_Torque_Cheat_Sheet.pdf" download>Download the PDF</a></div></section>
 <footer class="w">These are calculated starting values for metric coarse threads. Proof loads follow ISO 898-1, K values come from Shigley and Bowman. If the bolt or machine maker gives you a torque, use theirs.<br><br>Need a part modelled or a drawing made? Find me on Fiverr: <a href="https://www.fiverr.com/m_hikmatjon">fiverr.com/m_hikmatjon</a></footer>
 <script>{
 const P={M6:[6,11600,16700,19500],M8:[8,21200,30400,35500],M10:[10,33700,48100,56300],M12:[12,48900,70000,81800],M16:[16,91000,130000,152000],M20:[20,147000,203000,238000]};
